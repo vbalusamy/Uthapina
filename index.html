@@ -14,7 +14,9 @@
       const player = IVSPlayer.create();
       player.attachHTMLVideoElement(document.getElementById('video-player'));
       // Replace the link below with your actual AWS IVS Playback URL
-      player.load("https://08f26eac0e98.us-west-2.playback.live-video.net/api/video/v1/us-west-2.976193257052.channel.UQWIK1IUOuaF.m3u8");
+      //https://rithanya-uthapina.s3.us-west-2.amazonaws.com/ivs/v1/976193257052/UQWIK1IUOuaF/2026/7/31/17/47/5svvS2njYTIp/media/hls/master.m3u8
+      player.load("https://rithanya-uthapina.s3.us-west-2.amazonaws.com/ivs/v1/976193257052/UQWIK1IUOuaF/2026/7/31/17/47/5svvS2njYTIp/media/hls/master.m3u8");
+      //player.load("https://08f26eac0e98.us-west-2.playback.live-video.net/api/video/v1/us-west-2.976193257052.channel.UQWIK1IUOuaF.m3u8");
       player.play();
     }
   </script>
